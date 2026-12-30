@@ -1,4 +1,4 @@
-version 1 by A
+version 1 by A and B
 version 2
 version 3
 version 4
