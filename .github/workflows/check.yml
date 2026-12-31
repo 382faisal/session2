@@ -1,0 +1,12 @@
+name: Check
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  readme-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: test -f README.md
