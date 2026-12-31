@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - run: test -f app.txt
+      - run: test -f application.txt
 
   deploy:
     needs: test
